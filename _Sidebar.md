@@ -1,0 +1,5 @@
+* [Home](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki)
+* [Final presentation topics](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki/Final-presentation-topics)
+* [Scripts](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki/Scripts)
+   * [General coding advice](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki/General-coding-advice)
+   * [Week 1: freeze-out](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki/Week-1:-freeze-out)
