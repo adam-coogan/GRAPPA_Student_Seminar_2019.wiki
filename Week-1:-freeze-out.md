@@ -1,17 +1,18 @@
 In week 1, you will be producing scripts for calculating the thermal freeze-out of Dark Matter particles.
 
-### Suggestions
-
-* Write a function to calculate the Hubble constant as a function of temperature (thermal evolution of the universe).
-* Write a function to calculate the equilibrium number density of particles as a function of temperature (for relativistic particles and non-relativistic particles of mass m).
-* In the instantaneous freeze-out approximation, write a solver which determines the freeze-out temperature for hot dark matter (i.e. relativistic at freeze-out) relics, and the value of x = T/m when freeze-out occurs for cold dark matter relics, as a function of the annihilation cross section.
-* Use this to calculate the Dark Matter freeze-out density in the Universe for the cold dark matter case (WIMP miracle).
-* Freeze-out is not instantaneous: how can this be taken into account? What happens if annihilation proceeds through a massive mediator? How does the mediator affect freeze-out? Useful references are Steigman and Gondolo & Gelmini (see below).
-
 ### Outputs
 
-* Plot demonstrating the freeze-out process, showing the number density of particles n/T^3 as a function of the temperature of the Universe, m/T.
-* Plot showing the relic abundance as a function of the particle mass and annihilation cross section.
+* Assume freeze-out takes place instantaneously. This is the approximation Gamma(T_fo) ~ H(T_fo) discussed in lecture.
+   * Plot the present-day abundance of hot dark matter (where T_fo >> m) for different masses and cross sections. How does it scale with these variables?
+   * Do the same for cold dark matter (T_fo << m).
+* In reality, freeze-out does not happen instantaneously. Write a solver for the cold dark matter relic abundance that takes this into account. (See eg [Steigman et al 2012](https://arxiv.org/abs/1204.3622).)
+   * Create a plot for a few different DM masses and cross sections demonstrating the freeze-out process, showing the quantity Y=n/s as a function of the temperature the temperature variable x=m/T.
+   * Show the value of x_fo=m/T_fo estimated from instantaneous freeze-out on this plot. 
+
+### Suggestions
+
+* Write functions to calculate the Hubble constant and g_{*S} as a function of temperature.
+* Write functions to calculate the equilibrium number density of particles as a function of temperature (for the relativistic and non-relativistic cases).
 
 ### References
 * [Profumo 2012](https://arxiv.org/abs/1301.0952) sec 2.2
