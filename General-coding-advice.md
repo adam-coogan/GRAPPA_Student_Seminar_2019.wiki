@@ -1,6 +1,6 @@
 ## Python
 
-The code should be written in python. If you're new to python, try looking at some of the links in these notes. Inevitably, you'll need to install and use the numerical and scientific libraries [NumPy](http://www.numpy.org/) and [SciPy](https://www.scipy.org/).
+The code should be written in python. If you're new to python, try looking at some of the links in these notes. Inevitably, you'll need to install and use the numerical and scientific libraries [NumPy](http://www.numpy.org/) and [SciPy](https://www.scipy.org/) and the plotting library [Matplotlib](https://matplotlib.org/).
 
 Note that there are some differences between python2 and python3 (see here for a more detailed discussion). Try to stick to python3.
 
