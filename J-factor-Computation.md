@@ -1,1 +1,3 @@
 # Geometry
+
+![](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/blob/master/geometry.png)
