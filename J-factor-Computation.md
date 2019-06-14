@@ -10,3 +10,6 @@ We want to make a coordinates transformation from heliocentric coordinates to Ga
 The astrophysical factor in the (theta,Psi) direction is integrated over the line of sight as
 
 ![](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/blob/master/Eq2.png)
+
+We can use a simplified form for the dark matter profile to obtain an analytical solution to the line-of-sight integration like shown below:
+![](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/blob/master/J_factor_variation_with_slope.png)
