@@ -7,7 +7,7 @@ We want to make a coordinates transformation from heliocentric coordinates to Ga
 
 ![](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/blob/master/Eq1.png)
 
-The astrophysical factor in the (theta,Psi) direction is integrated over the line of sight as
+The astrophysical factor in the (theta,Psi) direction is obtained by integrating over the line of sight the dark matter density squared profile
 
 ![](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/blob/master/Eq2.png)
 
