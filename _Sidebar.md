@@ -5,3 +5,4 @@
    * [General coding advice](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki/General-coding-advice)
    * [Week 1: freeze-out](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki/Week-1:-freeze-out)
    * [Week 2: J-factor computation](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki/J-factor-Computation/) 
+   * [Week 3: Direct detection of dark matter](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/wiki/Week-3:-Direct-detection-of-Dark-Matter)
