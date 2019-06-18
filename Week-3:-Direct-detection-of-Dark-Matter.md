@@ -12,5 +12,5 @@ In week 3, you will write scripts for estimating the sensitivity reach of curren
 
 ## References
 
-[Auke-Pieter Colijn 2015](https://indico.nikhef.nl/event/869/material/0/1.pdf)
-[Xenon-1T](http://www.xenon1t.org/)
+- [Auke-Pieter Colijn 2015](https://indico.nikhef.nl/event/869/material/0/1.pdf)
+- [Xenon-1T](http://www.xenon1t.org/)
