@@ -14,4 +14,4 @@ In week 3, you will write scripts for estimating the sensitivity reach of curren
 
 - [Auke-Pieter Colijn 2015](https://indico.nikhef.nl/event/869/material/0/1.pdf)
 - [Xenon-1T](http://www.xenon1t.org/)
-- [Statistics lecture notes](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/blob/master/slides/Advanced_Statistics_2018_19.pdf)
+- [Statistics lecture notes](https://github.com/adam-coogan/GRAPPA_Student_Seminar_2019/blob/master/slides/Advanced_Statistics_2018_19.pdf). See Eq. (3).
