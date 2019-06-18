@@ -2,7 +2,7 @@ In week 3, you will write scripts for estimating the sensitivity reach of curren
 
 ## Outputs
 
-- Calculate the expected 95% C.L. upper limits on the WIMP-proton coupling cross-section, as function of the dark matter mass. To this end, assume that the target material is 500 kg of liquid Xenon, the recoil energy threshold is 3 keV, and the observation time is one year. Assume that the expected number of background events as well as the number of measured events is zero.
+- Calculate the expected 95% C.L. upper limits on the WIMP-proton coupling cross-section, as function of the dark matter mass. To this end, assume that the target material is 500 kg of liquid Xenon, the recoil energy threshold is 3 keV, and the observation time is one year. Assume that the expected number of background events as well as the number of measured events is zero. Compare your predicted constraints with the latest published constraints from the Xenon-1T experiment.
 - For the above scenario, assume that 10 events are measured with recoil energies between 3 keV and 10 keV, and 5 events are measured with recoil energies between 10 keV and 20 keV. Plot 68% and 95% reconstruction contours in the WIMP-proton coupling cross-section vs dark matter mass plane.
 
 ## Suggestions
@@ -13,3 +13,4 @@ In week 3, you will write scripts for estimating the sensitivity reach of curren
 ## References
 
 [Auke-Pieter Colijn 2015](https://indico.nikhef.nl/event/869/material/0/1.pdf)
+[Xenon-1T](http://www.xenon1t.org/)
