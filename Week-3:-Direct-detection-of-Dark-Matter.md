@@ -8,5 +8,5 @@ In week 3, you will write scripts for estimating the sensitivity reach of curren
 ## Suggestions
 
 - For the first point, first estimate the 95% CL upper limit on the number of expected signal events (given zero background and zero measured events). Then express the WIMP-proton cross-section as function of the dark matter mass and the expected number of signal events.  Plot results from 1 GeV to 1 TeV.
-- For the second point, calculate the number of expected events in the first and second recoil energy band in a grid that spans 10 to 1000 GeV of dark matter mass (in 20 logarithmical steps, use `np.logspace`), and in a suitable cross-section range (again 20 logarithmical steps).  You can then use `pyplot.contour` to plot the confidence contours. Increase the resolution such that the results become reasonably stable.
+- For the second point, calculate the number of expected events in the first and second recoil energy band in a grid that spans 10 to 1000 GeV of dark matter mass (in 20 logarithmical steps, use `numpy.logspace`), and in a suitable cross-section range (again 20 logarithmical steps).  You can then use `pyplot.contour` to plot the confidence contours. Increase the resolution such that the results become reasonably stable.
 
